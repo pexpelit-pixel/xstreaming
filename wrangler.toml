@@ -1,0 +1,10 @@
+# wrangler.toml
+name = "xstreaming"
+main = "index.js"
+compatibility_date = "2025-05-12"
+compatibility_flags = ["nodejs_compat"]
+
+
+kv_namespaces = [
+  { binding = "METADATA", id = "d220e376b58941a6aa82bc4b83913d66" }
+]
